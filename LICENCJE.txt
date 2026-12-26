@@ -1,0 +1,11 @@
+3AM korzysta z tych projektów:
+
+Electron, electron-updater       licencja MIT
+sherpa-onnx, ONNX Runtime        licencje Apache 2.0 i MIT
+Whisper (model pobierany osobno) licencja MIT
+Inter, Sofia Sans                SIL Open Font License 1.1
+
+Pełne teksty licencji:
+https://opensource.org/license/mit
+https://www.apache.org/licenses/LICENSE-2.0
+https://openfontlicense.org
