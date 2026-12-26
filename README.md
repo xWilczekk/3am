@@ -1,7 +1,7 @@
 <p align="center"><img src="img/ikona.png" width="112" alt="Ikona 3AM"></p>
 <h1 align="center">3AM</h1>
 <p align="center">Twój pulpit żyje tym, czego słuchasz.</p>
-<p align="center"><a href="https://github.com/xWilczekk/3am/releases/latest/download/3AM-instalator.exe"><b>Pobierz dla Windows</b></a></p>
+<p align="center"><a href="https://github.com/xWilczekk/3am/releases/latest/download/3AM-instalator.exe"><b>Pobierz dla Windows</b></a> &nbsp;|&nbsp; <a href="https://discord.gg/6xFsAqJSgd"><b>Discord 3AM</b></a></p>
 
 ![3AM, wygląd Czysty](img/clean.jpg)
 
@@ -30,7 +30,9 @@ Potrzebujesz 64-bitowego Windows 10 lub 11.
 
 ## Coś nie działa?
 
-Opisz to w zakładce [Issues](https://github.com/xWilczekk/3am/issues). Dołącz plik `dziennik.txt` z folderu `%APPDATA%\3AM`. Są w nim tytuły piosenek, które ostatnio klikałeś.
+Napisz na [Discordzie 3AM](https://discord.gg/6xFsAqJSgd) albo w zakładce [Issues](https://github.com/xWilczekk/3am/issues). Tam też czekam na pomysły i Twoje wyglądy.
+
+Przy błędzie dołącz plik `dziennik.txt` z folderu `%APPDATA%\3AM`. Są w nim tytuły piosenek, które ostatnio klikałeś.
 
 ---
 
