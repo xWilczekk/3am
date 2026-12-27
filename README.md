@@ -38,4 +38,6 @@ Przy błędzie dołącz plik `dziennik.txt` z folderu `%APPDATA%\3AM`. Są w nim
 
 3AM jest darmowe, ale kod nie jest publiczny. © 2026 xWilczekk. Licencje użytych bibliotek są w pliku [LICENCJE.txt](LICENCJE.txt).
 
+[Polityka prywatności / Privacy policy](PRIVACY.md)
+
 3AM nie jest powiązane ze Spotify, YouTube ani SoundCloud.
