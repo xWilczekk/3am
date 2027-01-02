@@ -34,7 +34,7 @@ Dwanaście efektów, od miękkiej poświaty po błyskawice, lasery i ogień. Kol
 
 ## Wszystko ustawisz po swojemu
 
-| 20 gotowych wyglądów | 18 teł, które ruszają się do muzyki |
+| 20 gotowych wyglądów | 18 teł, większość rusza się do muzyki |
 |---|---|
 | ![Zakładka Motywy](img/motywy.webp) | ![Zakładka Tło](img/tla.webp) |
 | **12 efektów światła** | **Układ pulpitu** |
@@ -98,7 +98,7 @@ Przy błędzie dołącz plik `dziennik.txt` z folderu `%APPDATA%\3AM`. Są w nim
 3AM brings your Windows desktop to life with the music you play. Start a song in Spotify or on YouTube and it picks up the cover colors, shows synced lyrics, plays the music video behind your icons and lights up the edges of your screen to the beat.
 
 - Music videos in the background, in sync with the song
-- 20 ready-made looks, 18 moving backgrounds, 12 light effects and a live desktop editor
+- 20 ready-made looks, 18 backgrounds, 12 light effects and a live desktop editor
 - Lyric cards and listening recaps to share
 - Free, no ads, no account needed. The whole app is available in English.
 
