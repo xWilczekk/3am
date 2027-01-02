@@ -1,7 +1,7 @@
 <p align="center"><img src="img/ikona.png" width="112" alt="Ikona 3AM"></p>
 <h1 align="center">3AM</h1>
 <p align="center">Twój pulpit żyje tym, czego słuchasz.</p>
-<p align="center"><a href="https://github.com/xWilczekk/3am/releases/latest/download/3AM-instalator.exe"><b>Pobierz dla Windows</b></a> &nbsp;|&nbsp; <a href="https://discord.gg/6xFsAqJSgd"><b>Discord 3AM</b></a></p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9N784SR170LV"><b>Pobierz z Microsoft Store</b></a> &nbsp;|&nbsp; <a href="https://github.com/xWilczekk/3am/releases/latest/download/3AM-instalator.exe"><b>Instalator .exe</b></a> &nbsp;|&nbsp; <a href="https://discord.gg/6xFsAqJSgd"><b>Discord 3AM</b></a></p>
 
 ![3AM, wygląd Czysty](img/clean.jpg)
 
@@ -21,6 +21,10 @@ Puszczasz muzykę w Spotify, a 3AM pokazuje ją na pulpicie: okładkę, tekst, o
 | ![Wygląd Synth](img/synth.jpg) | ![Wygląd Matrix](img/matrix.jpg) |
 
 ## Instalacja
+
+**Najprościej:** [3AM w Microsoft Store](https://apps.microsoft.com/detail/9N784SR170LV). Instaluje się bez ostrzeżeń, a aktualizacje robi Store.
+
+**Albo instalatorem**, który ma dodatkowo equalizer i ukrywanie ikon pulpitu:
 
 1. Pobierz [3AM-instalator.exe](https://github.com/xWilczekk/3am/releases/latest/download/3AM-instalator.exe) i uruchom.
 2. Windows może pokazać niebieskie okno „System Windows ochronił ten komputer”, bo instalator nie ma jeszcze płatnego podpisu. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
